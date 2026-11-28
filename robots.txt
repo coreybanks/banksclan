@@ -1,0 +1,12 @@
+# The Banks Clan — robots.txt
+# Since this is a private family site, let's keep it that way.
+
+User-agent: *
+Allow: /
+Allow: /privacy.html
+Allow: /tos.html
+
+# Google, if you're here for app verification, you can index the legal pages
+User-agent: Google
+Allow: /privacy.html
+Allow: /tos.html

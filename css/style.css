@@ -1,0 +1,215 @@
+/* ==========================================================================
+   The Banks Clan — Family Site Styles
+   ========================================================================== */
+
+:root {
+  --clr-bg: #0f1117;
+  --clr-surface: #1a1d27;
+  --clr-accent: #ff4d6d;
+  --clr-accent2: #7c3aed;
+  --clr-text: #f0f0f0;
+  --clr-muted: #9ca3af;
+  --radius: 1.25rem;
+  --font: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  background: var(--clr-bg);
+  color: var(--clr-text);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+a {
+  color: var(--clr-accent);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover { color: var(--clr-accent2); }
+
+/* ── NAV ── */
+nav {
+  width: 100%;
+  max-width: 900px;
+  padding: 1.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+}
+nav ul a {
+  color: var(--clr-muted);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+nav ul a:hover { color: var(--clr-text); }
+
+/* ── HERO ── */
+.hero {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  max-width: 700px;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero p {
+  color: var(--clr-muted);
+  font-size: 1.1rem;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* ── CARICATURE GRID ── */
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 2.5rem 0 1.5rem;
+}
+.section-subtitle {
+  text-align: center;
+  color: var(--clr-muted);
+  margin-top: -1rem;
+  margin-bottom: 2rem;
+}
+
+.caricatures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  width: 100%;
+  padding: 0 1rem;
+}
+.card {
+  background: var(--clr-surface);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: center;
+  transition: transform 0.25s, box-shadow 0.25s;
+  border: 1px solid rgba(255,255,255,0.04);
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 30px rgba(124, 58, 237, 0.18);
+}
+.card svg {
+  width: 100%;
+  max-width: 160px;
+  height: auto;
+  border-radius: 0.75rem;
+}
+.card h3 {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.card span {
+  display: block;
+  color: var(--clr-muted);
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+/* ── APP LINKS ── */
+.apps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  width: 100%;
+  padding: 0 1rem;
+}
+.app-card {
+  background: var(--clr-surface);
+  border-radius: var(--radius);
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.04);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(255, 77, 109, 0.12);
+}
+.app-card .icon {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+.app-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.app-card p { color: var(--clr-muted); font-size: 0.9rem; margin-bottom: 1rem; }
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent2));
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s;
+}
+.btn:hover { opacity: 0.85; color: #fff; }
+
+/* ── LEGAL PAGES ── */
+.legal {
+  max-width: 720px;
+  padding: 2rem 1rem 4rem;
+}
+.legal h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.legal p, .legal ul {
+  color: var(--clr-muted);
+  margin-bottom: 1rem;
+}
+.legal ul { padding-left: 1.5rem; }
+.legal h2 { font-size: 1.2rem; margin: 1.5rem 0 0.5rem; color: var(--clr-text); }
+
+/* ── FOOTER ── */
+footer {
+  width: 100%;
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  margin-top: auto;
+  color: var(--clr-muted);
+  font-size: 0.85rem;
+}
+footer a { color: var(--clr-muted); }
+footer a:hover { color: var(--clr-text); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .hero h1 { font-size: 2rem; }
+  nav ul { gap: 0.75rem; }
+  .caricatures { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+}

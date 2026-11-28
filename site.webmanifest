@@ -1,0 +1,12 @@
+{
+  "short_name": "Banks Clan",
+  "name": "The Banks Clan",
+  "icons": [{
+    "src": "icon.png",
+    "type": "image/png",
+    "sizes": "192x192"
+  }],
+  "start_url": "/",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117"
+}

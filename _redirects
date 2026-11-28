@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects
+# Send anything that doesn't match a file to the 404 page
+/*    /404.html   404
