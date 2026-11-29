@@ -3,6 +3,7 @@ wrangler.toml
 package.json
 README.md
 .assetsignore
+_redirects
 .git/
 .idea/
 node_modules/
