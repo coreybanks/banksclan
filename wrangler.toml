@@ -4,5 +4,3 @@ compatibility_date = "2025-09-03"
 
 [assets]
 directory = "."
-include = ["index.html", "404.html", "privacy.html", "tos.html", "favicon.ico", "*.css", "css/**", "*.webmanifest", "robots.txt", "*.svg"]
-exclude = ["**/node_modules/**", "**/.git/**", "**/.idea/**", "package.json", "wrangler.toml", "_worker.js"]
