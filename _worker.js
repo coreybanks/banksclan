@@ -3,6 +3,12 @@
 
 export default {
   async fetch(request, env) {
-    return await env.ASSETS.fetch(request);
+    const response = await env.ASSETS.fetch(request);
+    const headers = new Headers(response.headers);
+    headers.set('X-Worker-Diag', 'banksclan-worker');
+    return new Response(response.body, {
+      status: response.status,
+      headers,
+    });
   },
 };
